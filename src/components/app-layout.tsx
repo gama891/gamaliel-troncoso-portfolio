@@ -21,6 +21,12 @@ export function AppLayout({ children }: { children: React.ReactNode }) {
             <span className="rounded-full bg-secondary px-2.5 py-1 text-xs font-semibold text-secondary-foreground">
               {process.env.NEXT_PUBLIC_DEMO_READ_ONLY === "1" ? "Demo de solo lectura" : "Modo demo"}
             </span>
+            <a
+              href="/#experiencia"
+              className="text-xs font-semibold text-muted-foreground underline-offset-4 hover:text-foreground hover:underline sm:text-sm"
+            >
+              Portafolio
+            </a>
             <ThemeToggle />
           </div>
         </header>
