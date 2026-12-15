@@ -37,7 +37,7 @@
         <div class="hero-actions">
           <a class="button" href="/pabellon/?caso=consulta&amp;idioma=en">Open the Hilo Asistencial demo</a>
           <a class="button button-outline" href="/cv/CV_Gamaliel_Troncoso_EN.pdf" download>Download résumé</a>
-          <a class="button button-outline" href="https://mail.google.com/mail/?view=cm&fs=1&to=gamaliel.troncoso@gmail.com" target="_blank" rel="noopener noreferrer">Email me</a>
+          <a class="button button-outline contact-mail" href="mailto:gamaliel.troncoso@gmail.com" data-email="gamaliel.troncoso@gmail.com">Email me</a>
         </div>
       </div>
       <aside class="proof-flow" aria-labelledby="proof-title">
@@ -110,7 +110,7 @@
       <div class="contact-card">
         <div><h2 id="titulo-contacto">Let’s talk</h2><p class="intro">I'm looking to join a team as a full-stack developer. Reach out if you'd like to discuss my experience or a role.</p></div>
         <div class="contact-actions">
-          <a class="button" href="https://mail.google.com/mail/?view=cm&fs=1&to=gamaliel.troncoso@gmail.com" target="_blank" rel="noopener noreferrer">Email me</a>
+          <a class="button contact-mail" href="mailto:gamaliel.troncoso@gmail.com" data-email="gamaliel.troncoso@gmail.com">Email me</a>
           <p class="contact-address"><a href="mailto:gamaliel.troncoso@gmail.com">gamaliel.troncoso@gmail.com</a></p>
           <div class="social">
             <a href="https://www.linkedin.com/in/gamaliel-troncoso-216212261/">LinkedIn</a>
@@ -122,5 +122,23 @@
     </section>
   </main>
   <footer class="wrap footer"><span>Gamaliel Troncoso</span><a href="#inicio">Back to top</a></footer>
+  <script>
+    document.querySelectorAll("a.contact-mail").forEach(function (link) {
+      link.addEventListener("click", function (event) {
+        event.preventDefault();
+        var email = link.getAttribute("data-email") || "gamaliel.troncoso@gmail.com";
+        var previous = link.textContent;
+        function done(ok) {
+          link.textContent = ok ? "Email copied" : email;
+          window.setTimeout(function () { link.textContent = previous; }, 2000);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(email).then(function () { done(true); }).catch(function () { done(false); });
+        } else {
+          done(false);
+        }
+      });
+    });
+  </script>
 </body>
 </html>

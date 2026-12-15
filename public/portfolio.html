@@ -37,7 +37,7 @@
         <div class="hero-actions">
           <a class="button" href="/pabellon/?caso=consulta">Abrir demo de Hilo Asistencial</a>
           <a class="button button-outline" href="/cv/CV_Gamaliel_Troncoso_ES.pdf" download>Descargar CV</a>
-          <a class="button button-outline" href="https://mail.google.com/mail/?view=cm&fs=1&to=gamaliel.troncoso@gmail.com" target="_blank" rel="noopener noreferrer">Escríbeme por correo</a>
+          <a class="button button-outline contact-mail" href="mailto:gamaliel.troncoso@gmail.com" data-email="gamaliel.troncoso@gmail.com">Escríbeme por correo</a>
         </div>
       </div>
       <aside class="proof-flow" aria-labelledby="proof-title">
@@ -131,7 +131,7 @@
           <p class="intro">Busco incorporarme a un equipo como desarrollador fullstack. Si quieres conversar sobre mi experiencia o una vacante, puedes escribirme directamente.</p>
         </div>
         <div class="contact-actions">
-          <a class="button" href="https://mail.google.com/mail/?view=cm&fs=1&to=gamaliel.troncoso@gmail.com" target="_blank" rel="noopener noreferrer">Escríbeme por correo</a>
+          <a class="button contact-mail" href="mailto:gamaliel.troncoso@gmail.com" data-email="gamaliel.troncoso@gmail.com">Escríbeme por correo</a>
           <p class="contact-address"><a href="mailto:gamaliel.troncoso@gmail.com">gamaliel.troncoso@gmail.com</a></p>
           <div class="social">
             <a href="https://www.linkedin.com/in/gamaliel-troncoso-216212261/">LinkedIn</a>
@@ -143,5 +143,23 @@
     </section>
   </main>
   <footer class="wrap footer"><span>Gamaliel Troncoso</span><a href="#inicio">Volver arriba</a></footer>
+  <script>
+    document.querySelectorAll("a.contact-mail").forEach(function (link) {
+      link.addEventListener("click", function (event) {
+        event.preventDefault();
+        var email = link.getAttribute("data-email") || "gamaliel.troncoso@gmail.com";
+        var previous = link.textContent;
+        function done(ok) {
+          link.textContent = ok ? "Correo copiado" : email;
+          window.setTimeout(function () { link.textContent = previous; }, 2000);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(email).then(function () { done(true); }).catch(function () { done(false); });
+        } else {
+          done(false);
+        }
+      });
+    });
+  </script>
 </body>
 </html>
