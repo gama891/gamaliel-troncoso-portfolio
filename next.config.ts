@@ -25,6 +25,15 @@ const nextConfig: NextConfig = {
         ...(process.env.PORTFOLIO_BUNDLE === "1" ? [
           { source: "/", destination: "/portfolio.html" },
           { source: "/en", destination: "/en/index.html" },
+          // Ficha GamaDass: una sola página estática; el id va en la URL del navegador.
+          {
+            source: "/gamadass/products/:id",
+            destination: "/gamadass/products/__demo__/index.html",
+          },
+          {
+            source: "/gamadass/products/:id/",
+            destination: "/gamadass/products/__demo__/index.html",
+          },
         ] : []),
         { source: "/pabellon", destination: "/sign-in" },
       ],
