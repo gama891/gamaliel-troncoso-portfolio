@@ -1,0 +1,29 @@
+# Blueprint Render · Hilo Asistencial (publicación)
+# Conectar el repo privado y desplegar con este archivo, o crear el Web Service a mano.
+
+services:
+  - type: web
+    name: hilo-asistencial-demo
+    runtime: node
+    plan: starter
+    region: ohio
+    rootDir: .
+    buildCommand: npm ci --include=dev && npm run build:publicacion
+    startCommand: npm run start:publicacion -- --hostname 0.0.0.0
+    healthCheckPath: /
+    autoDeploy: false
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: PORTFOLIO_BUNDLE
+        value: "1"
+      - key: NEXT_TELEMETRY_DISABLED
+        value: "1"
+      - key: DATABASE_URL
+        sync: false
+      - key: DEMO_PUBLIC_URL
+        sync: false
+      - key: BETTER_AUTH_SECRET
+        sync: false
+      - key: DEMO_ACCOUNT_PASSWORD
+        sync: false
