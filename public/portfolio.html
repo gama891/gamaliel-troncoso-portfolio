@@ -24,6 +24,8 @@
       <a href="#experiencia">Proyectos y experiencia</a>
       <a href="#perfil">Perfil</a>
       <a href="#contacto">Contacto</a>
+      <a href="https://github.com/gama891" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/gamaliel-troncoso-216212261/" rel="noopener noreferrer">LinkedIn</a>
       <a href="/en/" lang="en" hreflang="en">English</a>
     </nav>
   </header>
@@ -39,6 +41,10 @@
           <a class="button button-outline" href="/cv/CV_Gamaliel_Troncoso_ES.pdf" download>Descargar CV</a>
           <a class="button button-outline contact-mail" href="mailto:gamaliel.troncoso@gmail.com" data-email="gamaliel.troncoso@gmail.com">Escríbeme por correo</a>
         </div>
+        <p class="hero-social">
+          <a href="https://github.com/gama891" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/gamaliel-troncoso-216212261/" rel="noopener noreferrer">LinkedIn</a>
+        </p>
       </div>
       <aside class="proof-flow" aria-labelledby="proof-title">
         <p class="label">Hilo Asistencial · caso de estudio</p>
@@ -59,7 +65,7 @@
             <header class="project-header">
               <p class="label">Codesud Chile SpA · Software Developer · Mar 2025 – Feb 2026</p>
               <h3 id="titulo-hilo">Hilo Asistencial</h3>
-              <p class="project-lead">Desarrollé Hilo Asistencial como único desarrollador en Codesud, desde el modelo de datos y las APIs hasta la interfaz clínica.</p>
+              <p class="project-lead">Único desarrollador en Codesud: modelo de datos, APIs e interfaz clínica de Hilo Asistencial.</p>
               <ul class="tags" aria-label="Tecnologías"><li>TypeScript</li><li>React</li><li>Next.js</li><li>PostgreSQL</li></ul>
             </header>
             <div class="case-grid">
@@ -78,21 +84,41 @@
             </div>
             <div class="case-grid case-scope">
               <div>
-                <h4>Desarrollo original en Codesud</h4>
-                <p>Escribí el código del sistema como único desarrollador. Mi trabajo abarcó la interfaz en React y Next.js, las APIs en TypeScript y el esquema relacional. El proyecto seguía en desarrollo al terminar mi etapa en Codesud.</p>
+                <h4>En Codesud</h4>
+                <p>El trabajo abarcó React/Next.js, APIs TypeScript y el esquema relacional. El proyecto seguía en desarrollo al terminar mi etapa.</p>
               </div>
               <div>
                 <h4>Demo del portafolio</h4>
-                <p>La adaptación posterior incorpora datos ficticios, una visita guiada y acceso de solo lectura para consultar el hemograma y descargar el informe.</p>
+                <p>Adaptación posterior con datos ficticios, visita guiada y acceso de solo lectura para consultar el hemograma y descargar el informe.</p>
               </div>
               <div>
                 <h4>Alcance actual</h4>
                 <p>El diseñador experimental de flujos exporta borradores JSON. La autorización para publicar la demo y el código de origen sigue pendiente.</p>
               </div>
             </div>
+            <div>
+              <h4>Rendimiento medido en la demo</h4>
+              <p class="metrics-note">Mediciones locales en compilación de producción con datos ficticios. No son resultados del alojamiento público.</p>
+              <ul class="metrics-list">
+                <li>80% menos peticiones API por recorrido</li>
+                <li>85% de reducción del tiempo SQL de cálculo de progreso</li>
+                <li>79% de reducción de latencia en descargas repetidas de PDF</li>
+                <li>171 ms hasta la disponibilidad de los controles de la ficha</li>
+              </ul>
+            </div>
+            <div class="evidence">
+              <figure>
+                <img src="/evidence/hilo-asistencial.png" alt="Captura de Hilo Asistencial: ficha de consulta médica con datos ficticios" width="960" height="540" loading="lazy">
+                <figcaption class="evidence-caption">Captura de la demo con datos ficticios</figcaption>
+              </figure>
+              <div class="evidence-actions">
+                <a href="/evidence/hilo-informe-ejemplo.pdf" download>PDF de ejemplo (datos ficticios)</a>
+                <a class="button project-demo" href="/pabellon/?caso=consulta">Explorar el caso de ejemplo</a>
+              </div>
+            </div>
             <div class="demo-panel">
               <p>Abre el caso ficticio, consulta dos registros del hemograma y descarga el informe de toda la atención.</p>
-              <a class="button project-demo" href="/pabellon/?caso=consulta">Explorar el caso de ejemplo</a>
+              <a class="button project-demo" href="/pabellon/?caso=consulta">Abrir demo en vivo</a>
             </div>
           </article>
           <article class="project" aria-labelledby="titulo-gamadass">
@@ -101,8 +127,16 @@
             <p>Desarrollé una plataforma de comercio electrónico con catálogo, carrito y gestión de pedidos. El servidor recalcula los importes a partir del catálogo y contrasta el monto capturado antes de marcar un pedido como pagado.</p>
             <p>Implementé integraciones con Webpay Plus y Mercado Pago para el flujo y la conciliación de pagos, y con Google Maps para la selección de ubicaciones. El servidor valida la zona de entrega.</p>
             <ul class="tags" aria-label="Tecnologías"><li>Next.js</li><li>React</li><li>TypeScript</li><li>PostgreSQL</li></ul>
-            <p>La demo reutiliza la interfaz comercial de GamaDass en modo demostración: puedes explorar el catálogo y el carrito; las compras y los pagos están deshabilitados.</p>
-            <p><a class="button" href="/gamadass/index.html">Probar demo de GamaDass</a></p>
+            <p>Modo demostración: puedes explorar catálogo, fichas y carrito. No admite compras, pagos ni operaciones comerciales reales.</p>
+            <div class="evidence">
+              <figure>
+                <img src="/evidence/gamadass.png" alt="Captura de GamaDass en modo demostración: catálogo y aviso de demo" width="960" height="540" loading="lazy">
+                <figcaption class="evidence-caption">Captura de la tienda en modo demostración</figcaption>
+              </figure>
+              <div class="evidence-actions">
+                <a class="button" href="/gamadass/index.html">Probar demo de GamaDass</a>
+              </div>
+            </div>
           </article>
           <article class="project" aria-labelledby="titulo-b2exc">
             <p class="label">B2Exc SpA · Junior Software Developer · Ene 2024 – Feb 2025</p>

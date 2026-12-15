@@ -105,9 +105,34 @@ dd { color: var(--subtle); }
 .proof-flow a { width: fit-content; color: var(--accent); }
 .case-scope { padding-top: 1rem; }
 .demo-panel > p { flex: 1 1 24rem; }
+.hero-social { display: flex; flex-wrap: wrap; gap: .85rem; margin-top: .85rem; }
+.hero-social a { color: var(--accent); font-size: .95rem; }
+.metrics-note { margin-top: .85rem; color: #564a63; font-size: .92rem; max-width: 47rem; }
+.metrics-list { margin: .55rem 0 0; padding-left: 1.15rem; color: #4e425b; max-width: 47rem; }
+.metrics-list li { margin: .25rem 0; }
+.evidence {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(12rem, .7fr);
+  gap: 1rem;
+  align-items: center;
+  margin-top: 1.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid #ded5e6;
+}
+.evidence img {
+  display: block;
+  width: 100%;
+  border: 1px solid #d5cadd;
+  border-radius: .5rem;
+  background: #eee8f5;
+}
+.evidence-actions { display: grid; gap: .65rem; }
+.evidence-actions a { color: #49355e; }
+.evidence-caption { color: #564a63; font-size: .9rem; }
 @media (max-width: 44rem) {
   .top { gap: .55rem; }
   .top nav { column-gap: .65rem; row-gap: .2rem; }
   .hero-actions .button { padding: .62rem .85rem; }
   .proof-flow { gap: .55rem; }
+  .evidence { grid-template-columns: 1fr; }
 }
