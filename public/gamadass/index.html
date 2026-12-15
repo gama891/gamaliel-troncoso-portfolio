@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <title>GamaDass · Demo</title>
+  <link rel="stylesheet" href="./demo.css">
+  <script type="module" src="./demo.js"></script>
+</head>
+<body>
+  <header>
+    <nav class="wrap navigation" aria-label="Navegación">
+      <a class="brand" href="#catalog">GamaDass</a>
+      <div class="actions">
+        <a id="portfolio" href="../#titulo-gamadass" data-text="portfolio">Portafolio</a>
+        <a class="button secondary" href="#cart" id="cart-link">Carrito (0)</a>
+      </div>
+    </nav>
+  </header>
+  <main class="wrap">
+    <p class="notice" data-text="notice">Demostración técnica con productos y precios ficticios.</p>
+    <section id="catalog">
+      <h1 tabindex="-1" data-text="catalog">Catálogo</h1>
+      <div class="filters">
+        <label><span data-text="search">Buscar productos</span><input id="search" type="search" maxlength="80"></label>
+        <label><span data-text="category">Categoría</span><select id="category"></select></label>
+        <button class="secondary" id="clear" data-text="clear">Limpiar filtros</button>
+      </div>
+      <p id="results" aria-live="polite"></p>
+      <div class="grid" id="products"></div>
+    </section>
+    <section id="detail" hidden></section>
+    <section id="cart" hidden></section>
+    <section id="checkout" hidden></section>
+    <section id="confirmation" hidden></section>
+    <p id="status" class="sr-only" role="status"></p>
+    <footer><button class="secondary" id="reset" data-text="reset">Reiniciar demostración</button></footer>
+  </main>
+</body>
+</html>

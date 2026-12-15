@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Gamaliel Troncoso, a full-stack developer in Chile. Explore Hilo Asistencial, a case study in interfaces, APIs and relational data.">
+  <meta name="theme-color" content="#1c1726">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Gamaliel Troncoso | Full-Stack Developer">
+  <meta property="og:description" content="Explore how Hilo Asistencial connects a care episode, its tests and a consolidated report.">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- PUBLICACION:INICIO -->
+  <!-- PUBLICACION:FIN -->
+  <title>Gamaliel Troncoso | Full-Stack Developer</title>
+  <link rel="alternate" hreflang="es" href="/">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#contenido" tabindex="0">Skip to content</a>
+  <header class="top wrap">
+    <a class="brand" href="#inicio" aria-label="Gamaliel Troncoso, home">GT<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#experiencia">Experience</a>
+      <a href="#perfil">About</a>
+      <a href="#contacto">Contact</a>
+      <a href="/" lang="es" hreflang="es">Español</a>
+    </nav>
+  </header>
+  <main id="contenido" tabindex="-1">
+    <section class="hero wrap" id="inicio" aria-labelledby="nombre">
+      <div>
+        <p class="label">Computer Engineering · University of Talca, Chile</p>
+        <h1 id="nombre">Gamaliel<br>Troncoso<span>.</span></h1>
+        <p class="intro"><strong>Full-stack developer.</strong> Nearly two years of professional experience building interfaces, APIs and data models for web applications.</p>
+        <p class="availability">Available now · Open to roles in Chile and internationally</p>
+        <div class="hero-actions">
+          <a class="button" href="/pabellon/?caso=consulta&amp;idioma=en">Open the Hilo Asistencial demo</a>
+          <a class="button button-outline" href="/cv/CV_Gamaliel_Troncoso_EN.pdf" download>Download résumé</a>
+          <a class="button button-outline" href="mailto:gamaliel.troncoso@gmail.com">Email me</a>
+        </div>
+      </div>
+      <aside class="proof-flow" aria-labelledby="proof-title">
+        <p class="label">Hilo Asistencial · case study</p>
+        <h2 id="proof-title">From consultation to report</h2>
+        <ol>
+          <li><strong>Consultation</strong><span>Groups related services in one care episode.</span></li>
+          <li><strong>Complete blood count</strong><span>Keeps its own records within the episode.</span></li>
+          <li><strong>PDF report</strong><span>Brings the consultation and related services together.</span></li>
+        </ol>
+        <a href="#hilo-asistencial">See how it works</a>
+      </aside>
+    </section>
+    <section class="work" id="experiencia" aria-labelledby="titulo-experiencia">
+      <div class="wrap section">
+        <h2 id="titulo-experiencia">Projects and experience</h2>
+        <div class="projects">
+          <article class="project featured-project" id="hilo-asistencial" aria-labelledby="titulo-hilo">
+            <header class="project-header">
+              <p class="label">Codesud Chile SpA · Software Developer · Mar 2025 – Feb 2026</p>
+              <h3 id="titulo-hilo">Hilo Asistencial</h3>
+              <p class="project-lead">I built Hilo Asistencial as the sole developer at Codesud, from the data model and APIs through to the clinical interface.</p>
+              <ul class="tags" aria-label="Technologies"><li>TypeScript</li><li>React</li><li>Next.js</li><li>PostgreSQL</li></ul>
+            </header>
+            <div class="case-grid">
+              <div><h4>The problem</h4><p>A single care episode can include several tests and procedures. When records are viewed in isolation, it is hard to reconstruct the case from the patient chart.</p></div>
+              <div><h4>Design decision</h4><p>I modeled services in PostgreSQL with a parent–child relationship. A blood test keeps its own records and stays linked to the consultation. The interface and consolidated report use the same hierarchy.</p></div>
+              <div><h4>Rules and verification</h4><p>The API validates required fields by record type and checks the conditions for closing a case. The portfolio version includes API tests and Playwright walkthroughs.</p></div>
+            </div>
+            <div class="case-grid case-scope">
+              <div><h4>Original work at Codesud</h4><p>I wrote the system code as the sole developer, covering the React and Next.js interface, TypeScript APIs and relational schema. The project was still in development when I left Codesud.</p></div>
+              <div><h4>Portfolio demo</h4><p>The later portfolio adaptation adds fictional data, a guided walkthrough and read-only access to inspect the blood-test records and download the report. The demo interface is in Spanish.</p></div>
+              <div><h4>Current scope</h4><p>The experimental workflow editor exports JSON drafts. Permission to publish the demo and original source code is still pending.</p></div>
+            </div>
+            <div class="demo-panel">
+              <p>Open the sample case, inspect two blood-test records and download the report for the full episode.</p>
+              <a class="button project-demo" href="/pabellon/?caso=consulta&amp;idioma=en">Explore the sample case</a>
+            </div>
+          </article>
+          <article class="project" aria-labelledby="titulo-gamadass">
+            <p class="label">Personal project · Commercial activity on hold</p>
+            <h3 id="titulo-gamadass">GamaDass</h3>
+            <p>I built an e-commerce platform with a product catalog, shopping cart and order management. The server recalculates order totals from the catalog and checks the amount captured before marking an order as paid.</p>
+            <p>I implemented Webpay Plus and Mercado Pago integrations for payment processing and reconciliation, and Google Maps for location selection. The server validates the delivery area.</p>
+            <ul class="tags" aria-label="Technologies"><li>Next.js</li><li>React</li><li>TypeScript</li><li>PostgreSQL</li></ul>
+            <p>The static demo recreates the catalog, cart and simulated checkout with fictional data. The original integrations and server-side rules remain outside the demo.</p>
+            <p><a class="button" href="/gamadass/index.html?lang=en">Try the GamaDass demo</a></p>
+          </article>
+          <article class="project" aria-labelledby="titulo-b2exc">
+            <p class="label">B2Exc SpA · Junior Software Developer · Jan 2024 – Feb 2025</p>
+            <h3 id="titulo-b2exc">Internal tools and dashboards</h3>
+            <p>I built React and Material UI interfaces for internal processes and dashboards with interactive filters. I worked on the C#/.NET backend, SQL Server queries, testing and deployment.</p>
+            <ul class="tags" aria-label="Technologies"><li>React</li><li>Material UI</li><li>C# / .NET</li><li>SQL Server</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="wrap section profile" id="perfil" aria-labelledby="titulo-perfil">
+      <div>
+        <h2 id="titulo-perfil">About</h2>
+        <p class="intro">I studied Computer Engineering at the University of Talca. My work spans interfaces, REST APIs and relational data models.</p>
+      </div>
+      <dl>
+        <div><dt>Frontend</dt><dd>React, Next.js, TypeScript</dd></div>
+        <div><dt>Backend</dt><dd>Node.js, C# / .NET, Python</dd></div>
+        <div><dt>Data</dt><dd>PostgreSQL, SQL Server, Pandas</dd></div>
+      </dl>
+    </section>
+    <section class="wrap section contact" id="contacto" aria-labelledby="titulo-contacto">
+      <div class="contact-card">
+        <div><h2 id="titulo-contacto">Let’s talk</h2><p class="intro">I'm looking to join a team as a full-stack developer. Reach out if you'd like to discuss my experience or a role.</p></div>
+        <div class="contact-actions">
+          <a class="button" href="mailto:gamaliel.troncoso@gmail.com">Email me</a>
+          <p class="contact-address">gamaliel.troncoso@gmail.com</p>
+          <div class="social">
+            <a href="https://www.linkedin.com/in/gamaliel-troncoso-216212261/">LinkedIn</a>
+            <a href="https://github.com/gama891">GitHub</a>
+            <a href="/cv/CV_Gamaliel_Troncoso_ES.pdf" download>Résumé in Spanish</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>Gamaliel Troncoso</span><a href="#inicio">Back to top</a></footer>
+</body>
+</html>
