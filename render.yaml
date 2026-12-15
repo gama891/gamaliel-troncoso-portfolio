@@ -5,8 +5,9 @@ services:
   - type: web
     name: hilo-asistencial-demo
     runtime: node
-    plan: starter
-    region: ohio
+    # Free evita pedir tarjeta ya; subir a starter en el dashboard cuando haya pago.
+    plan: free
+    region: oregon
     rootDir: .
     buildCommand: npm ci --include=dev && npm run build:publicacion
     startCommand: npm run start:publicacion -- --hostname 0.0.0.0
