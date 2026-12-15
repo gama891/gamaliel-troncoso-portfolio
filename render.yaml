@@ -1,9 +1,9 @@
-# Blueprint Render · Hilo Asistencial (publicación)
-# Conectar el repo privado y desplegar con este archivo, o crear el Web Service a mano.
+# Blueprint Render · Portafolio Gamaliel Troncoso (publicación)
+# Conectar el repo y desplegar con este archivo, o crear el Web Service a mano.
 
 services:
   - type: web
-    name: hilo-asistencial-demo
+    name: gamaliel-troncoso-portfolio
     runtime: node
     # Free evita pedir tarjeta ya; subir a starter en el dashboard cuando haya pago.
     plan: free
