@@ -25,7 +25,28 @@ const nextConfig: NextConfig = {
         ...(process.env.PORTFOLIO_BUNDLE === "1" ? [
           { source: "/", destination: "/portfolio.html" },
           { source: "/en", destination: "/en/index.html" },
-          // Ficha GamaDass: una sola página estática; el id va en la URL del navegador.
+          // GamaDass export: Next no sirve index.html de carpetas públicas con trailing slash.
+          { source: "/gamadass", destination: "/gamadass/index.html" },
+          { source: "/gamadass/", destination: "/gamadass/index.html" },
+          ...[
+            "cart",
+            "checkout",
+            "login",
+            "signup",
+            "pedidos",
+            "pedidos/buscar",
+            "terminos",
+            "privacidad",
+            "derechos",
+            "category/oficina",
+            "category/aseo-y-limpieza",
+            "category/escolar",
+            "category/tecnologia-y-electronica",
+          ].flatMap((path) => [
+            { source: `/gamadass/${path}`, destination: `/gamadass/${path}/index.html` },
+            { source: `/gamadass/${path}/`, destination: `/gamadass/${path}/index.html` },
+          ]),
+          // Ficha: una sola página estática; el id real queda en la URL del navegador.
           {
             source: "/gamadass/products/:id",
             destination: "/gamadass/products/__demo__/index.html",
