@@ -1,0 +1,10 @@
+.git/
+.vercel/
+.env*
+node_modules/
+.next/
+outputs/
+playwright-report/
+test-results/
+*.pem
+*.credentials.json
