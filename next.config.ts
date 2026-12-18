@@ -46,14 +46,14 @@ const nextConfig: NextConfig = {
             { source: `/gamadass/${path}`, destination: `/gamadass/${path}/index.html` },
             { source: `/gamadass/${path}/`, destination: `/gamadass/${path}/index.html` },
           ]),
-          // Ficha: una sola página estática; el id real queda en la URL del navegador.
+          // Cada ficha ficticia tiene su propio HTML prerenderizado.
           {
-            source: "/gamadass/products/:id",
-            destination: "/gamadass/products/__demo__/index.html",
+            source: "/gamadass/products/:id([a-zA-Z0-9_-]+)",
+            destination: "/gamadass/products/:id/index.html",
           },
           {
-            source: "/gamadass/products/:id/",
-            destination: "/gamadass/products/__demo__/index.html",
+            source: "/gamadass/products/:id([a-zA-Z0-9_-]+)/",
+            destination: "/gamadass/products/:id/index.html",
           },
         ] : []),
         { source: "/pabellon", destination: "/sign-in" },
