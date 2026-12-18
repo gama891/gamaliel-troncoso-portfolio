@@ -83,7 +83,7 @@ dd { color: var(--subtle); }
 .case-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.4rem; border-top: 1px solid #ded5e6; padding-top: 1.35rem; }
 .project h4 { margin: 0 0 .4rem; font-size: 1rem; }
 .case-grid p, .demo-panel p { color: #4e425b; max-width: 47rem; }
-.demo-panel { display: flex; align-items: center; border-top: 1px solid #ded5e6; padding-top: 1.35rem; }
+.demo-panel { display: flex; align-items: center; flex-wrap: wrap; gap: .7rem 1rem; border-top: 1px solid #ded5e6; padding-top: 1.35rem; }
 .project-demo { margin: 0; border-radius: .4rem; background: #49355e; color: white; }
 .project-demo:hover { background: #3a284e; }
 .project-demo:focus-visible { outline-color: #49355e; }
