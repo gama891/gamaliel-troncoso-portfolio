@@ -37,7 +37,7 @@
         <p class="intro"><strong>Desarrollador fullstack.</strong> Cerca de dos años de experiencia profesional construyendo interfaces, APIs y modelos de datos para aplicaciones web.</p>
         <p class="availability">Disponibilidad inmediata · Chile y oportunidades internacionales</p>
         <div class="hero-actions">
-          <a class="button" href="/pabellon/?caso=consulta">Abrir demo de Hilo Asistencial</a>
+          <a class="button" href="#demos">Ver demos</a>
           <a class="button button-outline" href="/cv/CV_Gamaliel_Troncoso_ES.pdf" download>Descargar CV</a>
           <a class="button button-outline contact-mail" href="mailto:gamaliel.troncoso@gmail.com" data-email="gamaliel.troncoso@gmail.com">Escríbeme por correo</a>
         </div>
@@ -47,95 +47,65 @@
         </p>
       </div>
       <aside class="proof-flow" aria-labelledby="proof-title">
-        <p class="label">Hilo Asistencial · caso de estudio</p>
-        <h2 id="proof-title">De la consulta al informe</h2>
-        <ol>
-          <li><strong>Consulta médica</strong><span>Agrupa los servicios de una atención.</span></li>
-          <li><strong>Hemograma</strong><span>Conserva sus propios registros.</span></li>
-          <li><strong>Informe PDF</strong><span>Reúne la consulta y sus servicios asociados.</span></li>
-        </ol>
-        <a href="#hilo-asistencial">Ver cómo funciona</a>
+        <h2 id="proof-title">Demos</h2>
+        <ul>
+          <li><strong><a href="#hilo-asistencial">Hilo Asistencial</a></strong><span>Consulta y gestión de servicios clínicos</span></li>
+          <li><strong><a href="#gamadass">GamaDass</a></strong><span>Catálogo y compra simulada</span></li>
+        </ul>
       </aside>
     </section>
     <section class="work" id="experiencia" aria-labelledby="titulo-experiencia">
       <div class="wrap section">
         <h2 id="titulo-experiencia">Proyectos y experiencia</h2>
-        <div class="projects">
-          <article class="project featured-project" id="hilo-asistencial" aria-labelledby="titulo-hilo">
+        <div class="projects" id="demos">
+          <article class="project demo-project" id="hilo-asistencial" aria-labelledby="titulo-hilo">
             <header class="project-header">
               <p class="label">Codesud Chile SpA · Software Developer · Mar 2025 – Feb 2026</p>
               <h3 id="titulo-hilo">Hilo Asistencial</h3>
-              <p class="project-lead">Único desarrollador en Codesud: modelo de datos, APIs e interfaz clínica de Hilo Asistencial.</p>
+              <p class="project-lead">De la consulta médica al informe consolidado.</p>
               <ul class="tags" aria-label="Tecnologías"><li>TypeScript</li><li>React</li><li>Next.js</li><li>PostgreSQL</li></ul>
             </header>
             <div class="case-grid">
               <div>
-                <h4>El problema</h4>
-                <p>Una atención puede involucrar varios exámenes y procedimientos. Si cada registro se consulta por separado, cuesta reconstruir el caso desde la ficha del paciente.</p>
+                <h4>Desarrollo</h4>
+                <p>Fui el único desarrollador en Codesud. Construí la interfaz, las API en TypeScript y el modelo relacional.</p>
               </div>
               <div>
-                <h4>La decisión de diseño</h4>
-                <p>Modelé los servicios en PostgreSQL con una relación padre–hijo. Un hemograma conserva sus registros y queda vinculado a la consulta. La interfaz y el informe consolidado recorren esa misma jerarquía.</p>
+                <h4>Lógica del sistema</h4>
+                <p>Una jerarquía de servicios en PostgreSQL conecta la consulta con sus exámenes y alimenta el informe PDF. La API valida registros y condiciones de cierre.</p>
               </div>
               <div>
-                <h4>Reglas y pruebas</h4>
-                <p>La API valida los campos obligatorios según el tipo de registro y comprueba las condiciones de cierre de la atención. La versión para el portafolio incluye pruebas de API y recorridos con Playwright.</p>
-              </div>
-            </div>
-            <div class="case-grid case-scope">
-              <div>
-                <h4>En Codesud</h4>
-                <p>El trabajo abarcó React/Next.js, APIs TypeScript y el esquema relacional. El proyecto seguía en desarrollo al terminar mi etapa.</p>
-              </div>
-              <div>
-                <h4>Demo del portafolio</h4>
-                <p>Adaptación posterior con datos ficticios, visita guiada y acceso de solo lectura para consultar el hemograma y descargar el informe.</p>
-              </div>
-              <div>
-                <h4>Alcance actual</h4>
-                <p>El diseñador experimental de flujos exporta borradores JSON. La autorización para publicar la demo y el código de origen sigue pendiente.</p>
-              </div>
-            </div>
-            <div>
-              <h4>Rendimiento medido en la demo</h4>
-              <p class="metrics-note">Mediciones locales en compilación de producción con datos ficticios. No son resultados del alojamiento público.</p>
-              <ul class="metrics-list">
-                <li>80% menos peticiones API por recorrido</li>
-                <li>85% de reducción del tiempo SQL de cálculo de progreso</li>
-                <li>79% de reducción de latencia en descargas repetidas de PDF</li>
-                <li>171 ms hasta la disponibilidad de los controles de la ficha</li>
-              </ul>
-            </div>
-            <div class="evidence">
-              <figure>
-                <img src="/evidence/hilo-asistencial.png" alt="Captura de Hilo Asistencial: ficha de consulta médica con datos ficticios" width="960" height="540" loading="lazy">
-                <figcaption class="evidence-caption">Captura de la demo con datos ficticios</figcaption>
-              </figure>
-              <div class="evidence-actions">
-                <a href="/evidence/hilo-informe-ejemplo.pdf" download>PDF de ejemplo (datos ficticios)</a>
-                <a class="button project-demo" href="/pabellon/?caso=consulta">Explorar el caso de ejemplo</a>
+                <h4>En la demo</h4>
+                <p>Recorre una consulta ficticia de solo lectura, revisa un hemograma y descarga su informe. <a href="/evidence/hilo-informe-ejemplo.pdf" download>PDF de ejemplo</a>.</p>
               </div>
             </div>
             <div class="demo-panel">
-              <p>Abre el caso ficticio, consulta dos registros del hemograma y descarga el informe de toda la atención.</p>
-              <a class="button project-demo" href="/pabellon/?caso=consulta">Abrir demo en vivo</a>
+              <a class="button project-demo" href="/pabellon/?caso=consulta" aria-describedby="titulo-hilo">Abrir demo</a>
             </div>
           </article>
-          <article class="project" aria-labelledby="titulo-gamadass">
-            <p class="label">Proyecto personal · En pausa comercial</p>
-            <h3 id="titulo-gamadass">GamaDass</h3>
-            <p>Desarrollé una plataforma de comercio electrónico con catálogo, carrito y gestión de pedidos. El servidor recalcula los importes a partir del catálogo y contrasta el monto capturado antes de marcar un pedido como pagado.</p>
-            <p>Implementé integraciones con Webpay Plus y Mercado Pago para el flujo y la conciliación de pagos, y con Google Maps para la selección de ubicaciones. El servidor valida la zona de entrega.</p>
-            <ul class="tags" aria-label="Tecnologías"><li>Next.js</li><li>React</li><li>TypeScript</li><li>PostgreSQL</li></ul>
-            <p>Modo demostración: puedes explorar catálogo, fichas y carrito. No admite compras, pagos ni operaciones comerciales reales.</p>
-            <div class="evidence">
-              <figure>
-                <img src="/evidence/gamadass.png" alt="Captura de GamaDass en modo demostración: catálogo y aviso de demo" width="960" height="540" loading="lazy">
-                <figcaption class="evidence-caption">Captura de la tienda en modo demostración</figcaption>
-              </figure>
-              <div class="evidence-actions">
-                <a class="button" href="/gamadass/index.html">Probar demo de GamaDass</a>
+          <article class="project demo-project" id="gamadass" aria-labelledby="titulo-gamadass">
+            <header class="project-header">
+              <p class="label">Proyecto personal · En pausa comercial</p>
+              <h3 id="titulo-gamadass">GamaDass</h3>
+              <p class="project-lead">Comercio electrónico con catálogo, carrito y gestión de pedidos.</p>
+              <ul class="tags" aria-label="Tecnologías"><li>Next.js</li><li>React</li><li>TypeScript</li><li>PostgreSQL</li></ul>
+            </header>
+            <div class="case-grid">
+              <div>
+                <h4>Desarrollo</h4>
+                <p>Desarrollé el catálogo, el carrito y el flujo de pedidos. El servidor recalcula los importes y verifica el monto capturado.</p>
               </div>
+              <div>
+                <h4>Lógica del sistema</h4>
+                <p>Implementé Webpay Plus y Mercado Pago para pagos y conciliación, y Google Maps para elegir la ubicación y validar la zona de entrega.</p>
+              </div>
+              <div>
+                <h4>En la demo</h4>
+                <p>Filtra el catálogo, modifica el carrito y completa un pedido simulado con datos ficticios.</p>
+              </div>
+            </div>
+            <div class="demo-panel">
+              <a class="button project-demo" href="/gamadass/index.html?lang=es" aria-describedby="titulo-gamadass">Abrir demo</a>
             </div>
           </article>
           <article class="project" aria-labelledby="titulo-b2exc">
